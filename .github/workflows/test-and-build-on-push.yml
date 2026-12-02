@@ -15,7 +15,6 @@ on:
       - '.gitignore'
       - '.husky/**'
       - 'CODEOWNERS'
-      - 'docker-compose/**'
       - 'LICENSE'
   pull_request:
     paths-ignore:
@@ -25,7 +24,6 @@ on:
       - '.gitignore'
       - '.husky/**'
       - 'CODEOWNERS'
-      - 'docker-compose/**'
       - 'LICENSE'
 
 # Minste privilegium: toppnivået nullstiller alle token-rettigheter, hver jobb deklarerer eksplisitt det den trenger.
