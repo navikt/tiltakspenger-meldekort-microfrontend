@@ -17,3 +17,11 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - "@navikt/*"
   - "@nais/*"
+
+# Sikkerhetsfikser i transitive dev-avhengigheter.
+# cross-spawn: CVE-2026-137199 (CRITICAL), CVE-2026-137197 og CVE-2026-137198 (HIGH).
+# minimatch: CVE-2026-118764 og CVE-2026-140006 (MEDIUM).
+# Fjernes når foreldrepakkene selv drar inn fiksversjonen (`pnpm why <pakke>`).
+overrides:
+  "cross-spawn@<7.1.1": ^7.1.1
+  "minimatch@<11.0.8": ^11.0.8
